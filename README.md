@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🏁 Pathfinder
+# Pathfinder
 
 **The line follower robot by Nova Dynamix**
 
