@@ -1,3 +1,4 @@
+
 <div align="center">
 
 # Pathfinder
@@ -11,8 +12,7 @@
 [![Website](https://img.shields.io/badge/buy-novadynamix.in-5124C9)](https://novadynamix.in)
 [![Instagram](https://img.shields.io/badge/Instagram-nova__dynamix-E4405F?logo=instagram&logoColor=white)](https://www.instagram.com/nova_dynamix)
 
-<img src="images/pathfinder.png" width="460" alt="Pathfinder line follower robot">
-
+<img width="520" height="530" alt="pathfinder" src="https://github.com/user-attachments/assets/3eaa387d-85cd-4882-8ee5-7b278ba12574" />
 </div>
 
 ---
