@@ -185,3 +185,10 @@ Remove the HC-05, upload, and race. 🏁
 Built by **Nova Dynamix**
 
 </div>
+
+<img width="2000" height="1414" alt="LINE FOLLOWER BROCHURE (2)" src="https://github.com/user-attachments/assets/249b5cdf-c85b-4117-b733-5146876dc302" />
+
+
+
+
+
