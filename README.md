@@ -61,23 +61,23 @@
 
 These are all included in the kit. If you are building it yourself, buy or print them.
 
-| Part | Qty | For DIY builders |
-|---|---|---|
-| ONECHIP Nano Shield | 1 | Buy from [novadynamix.in](https://novadynamix.in) |
-| Arduino Nano | 1 | Buy |
-| TB6612FNG motor driver | 1 | Buy |
-| 5V buck converter | 1 | Buy |
-| HC-05 Bluetooth module | 1 | Buy |
-| 8-channel analog IR array | 1 | Buy |
-| Battery holder | 1 | Buy |
-| 3.7V Li-ion cell | 2 | Buy |
-| Jumper wires | 10 | Buy |
-| N20 motor, 600 RPM | 2 | Buy |
-| N20 wheels | 2 | Buy |
-| Castor wheel | 1 | Buy |
-| M3 nuts and bolts | 16 | Buy |
-| Robot chassis | 1 | 🖨️ 3D print |
-| Motor brackets | 2 | 🖨️ 3D print |
+| Part | Qty | PATHFINDER Kit | For DIY builders |
+|---|---|---|---|
+| ONECHIP Nano Shield | 1 | Included in the kit | Buy from [novadynamix.in](https://novadynamix.in) |
+| Arduino Nano | 1 | Included in the kit | Buy |
+| TB6612FNG motor driver | 1 | Included in the kit | Buy |
+| 5V buck converter | 1 | Included in the kit | Buy |
+| HC-05 Bluetooth module | 1 | Included in the kit | Buy |
+| 8-channel analog IR array | 1 | Included in the kit | Buy |
+| Battery holder | 1 | Included in the kit | Buy |
+| 3.7V Li-ion cell | 2 | Included in the kit | Buy |
+| Jumper wires | 10 | Included in the kit | Buy |
+| N20 motor, 600 RPM | 2 | Included in the kit | Buy |
+| N20 wheels | 2 | Included in the kit | Buy |
+| Castor wheel | 1 | Included in the kit | Buy |
+| M3 nuts and bolts | 16 | Included in the kit | Buy |
+| Robot chassis | 1 | Included in the kit | 3D print |
+| Motor brackets | 2 | Included in the kit | 3D print |
 
 > N20 motors often come without wires. If yours do, you will need to solder them.
 
